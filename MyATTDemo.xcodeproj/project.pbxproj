@@ -1,0 +1,574 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A9ABE33AD12CE45CC7B0389 /* BillAndPayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC0281FDF3C418D4C1D3C41E /* BillAndPayView.swift */; };
+		217070C0041475E568AE7ADC /* SupportNetworkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F05C533B262ECF1D37EB4F3A /* SupportNetworkView.swift */; };
+		26660DBC075B4F8BC891FFEA /* MockAccountData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79DE921D141E8FCE05B0CC46 /* MockAccountData.swift */; };
+		2FC070FFC7577DA2FC25EDCB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 739DC8CB23CC796D8A700556 /* Assets.xcassets */; };
+		32879182A94EC54863FF531F /* PlanUpgradeCheckoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F330FD7940EE06E4B76F1E0A /* PlanUpgradeCheckoutView.swift */; };
+		4991DCFF052F20845860F86D /* UpgradePricingEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3835E571C6FB7DC047206F55 /* UpgradePricingEngineTests.swift */; };
+		52C9E7A89235CD0802920C72 /* UpgradePricingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69AE193E83099032DD1249C2 /* UpgradePricingEngine.swift */; };
+		6E76B3574DA3AEB7A9376AB3 /* AccountHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2908A366B198CF45FA4F5481 /* AccountHomeView.swift */; };
+		A59F68BAF8BC2C00C16411A0 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E71C716C084A8835CADAC4A4 /* RootTabView.swift */; };
+		A8A314506A9D5C784193AB99 /* ShopAndUpgradeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052094292883FD04EE74135C /* ShopAndUpgradeView.swift */; };
+		CD76B4597D8C05BBDD5E160F /* ATTTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0E884360F59C2C8AD9FE9E1 /* ATTTheme.swift */; };
+		D2398B6B7B8423E4A239F5DC /* ATTBrandingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA92BBB0B93D826267DDB59 /* ATTBrandingViews.swift */; };
+		E4610967B9B5F0D04E0FC7DB /* MyATTDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 947D82A060CF4D3B2C497D54 /* MyATTDemoApp.swift */; };
+		EDB83449056A9E6616682097 /* MyATTDemoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E6F2497438B817C4B1465A2 /* MyATTDemoUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		71C0805147143EBBDA358721 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FD120222E0A7B9E5E0721E14 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CF3FD1ABF29320B254EBDC45;
+			remoteInfo = MyATTDemo;
+		};
+		D5AC77E7FC7FDBBAC8D7D1C7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FD120222E0A7B9E5E0721E14 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CF3FD1ABF29320B254EBDC45;
+			remoteInfo = MyATTDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		052094292883FD04EE74135C /* ShopAndUpgradeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopAndUpgradeView.swift; sourceTree = "<group>"; };
+		2908A366B198CF45FA4F5481 /* AccountHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountHomeView.swift; sourceTree = "<group>"; };
+		3835E571C6FB7DC047206F55 /* UpgradePricingEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpgradePricingEngineTests.swift; sourceTree = "<group>"; };
+		3E6F2497438B817C4B1465A2 /* MyATTDemoUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyATTDemoUITests.swift; sourceTree = "<group>"; };
+		69AE193E83099032DD1249C2 /* UpgradePricingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpgradePricingEngine.swift; sourceTree = "<group>"; };
+		6F1F12AC5C652D2D9FC5723E /* MyATTDemoTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MyATTDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		739DC8CB23CC796D8A700556 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		79DE921D141E8FCE05B0CC46 /* MockAccountData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAccountData.swift; sourceTree = "<group>"; };
+		947D82A060CF4D3B2C497D54 /* MyATTDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyATTDemoApp.swift; sourceTree = "<group>"; };
+		9CE6125E6F758E6005890FD3 /* MyATTDemo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MyATTDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0E884360F59C2C8AD9FE9E1 /* ATTTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ATTTheme.swift; sourceTree = "<group>"; };
+		CCA92BBB0B93D826267DDB59 /* ATTBrandingViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ATTBrandingViews.swift; sourceTree = "<group>"; };
+		E71C716C084A8835CADAC4A4 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		EC0281FDF3C418D4C1D3C41E /* BillAndPayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillAndPayView.swift; sourceTree = "<group>"; };
+		F05C533B262ECF1D37EB4F3A /* SupportNetworkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportNetworkView.swift; sourceTree = "<group>"; };
+		F330FD7940EE06E4B76F1E0A /* PlanUpgradeCheckoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanUpgradeCheckoutView.swift; sourceTree = "<group>"; };
+		F6247A99021F3010F1DE7954 /* MyATTDemoUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MyATTDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		003B81B8B3D86BE16D77C664 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				79DE921D141E8FCE05B0CC46 /* MockAccountData.swift */,
+				69AE193E83099032DD1249C2 /* UpgradePricingEngine.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		0C482DE180A3DAE4F05A6058 = {
+			isa = PBXGroup;
+			children = (
+				F17B63CE9248BB54B5555393 /* MyATTDemo */,
+				B41DD678E5434C86474DE9B5 /* MyATTDemoTests */,
+				EBD4A75B363229BB34285C6A /* MyATTDemoUITests */,
+				E68C21E9CF5C104ED4B01DBE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		78A270B3B0AA0590C92E96A0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2908A366B198CF45FA4F5481 /* AccountHomeView.swift */,
+				EC0281FDF3C418D4C1D3C41E /* BillAndPayView.swift */,
+				F330FD7940EE06E4B76F1E0A /* PlanUpgradeCheckoutView.swift */,
+				E71C716C084A8835CADAC4A4 /* RootTabView.swift */,
+				052094292883FD04EE74135C /* ShopAndUpgradeView.swift */,
+				F05C533B262ECF1D37EB4F3A /* SupportNetworkView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA4D1C7896F49DB9C1E9AF08 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				CCA92BBB0B93D826267DDB59 /* ATTBrandingViews.swift */,
+				C0E884360F59C2C8AD9FE9E1 /* ATTTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		B41DD678E5434C86474DE9B5 /* MyATTDemoTests */ = {
+			isa = PBXGroup;
+			children = (
+				3835E571C6FB7DC047206F55 /* UpgradePricingEngineTests.swift */,
+			);
+			path = MyATTDemoTests;
+			sourceTree = "<group>";
+		};
+		E68C21E9CF5C104ED4B01DBE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9CE6125E6F758E6005890FD3 /* MyATTDemo.app */,
+				6F1F12AC5C652D2D9FC5723E /* MyATTDemoTests.xctest */,
+				F6247A99021F3010F1DE7954 /* MyATTDemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EBD4A75B363229BB34285C6A /* MyATTDemoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				3E6F2497438B817C4B1465A2 /* MyATTDemoUITests.swift */,
+			);
+			path = MyATTDemoUITests;
+			sourceTree = "<group>";
+		};
+		F17B63CE9248BB54B5555393 /* MyATTDemo */ = {
+			isa = PBXGroup;
+			children = (
+				739DC8CB23CC796D8A700556 /* Assets.xcassets */,
+				947D82A060CF4D3B2C497D54 /* MyATTDemoApp.swift */,
+				003B81B8B3D86BE16D77C664 /* Models */,
+				AA4D1C7896F49DB9C1E9AF08 /* Theme */,
+				78A270B3B0AA0590C92E96A0 /* Views */,
+			);
+			path = MyATTDemo;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1555EC96943777F31FDB7C30 /* MyATTDemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 306AFF4D8B1A690E1DADF062 /* Build configuration list for PBXNativeTarget "MyATTDemoUITests" */;
+			buildPhases = (
+				F4C68C34B84F6A310E295CEC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D5962166BF892D9557CB317B /* PBXTargetDependency */,
+			);
+			name = MyATTDemoUITests;
+			packageProductDependencies = (
+			);
+			productName = MyATTDemoUITests;
+			productReference = F6247A99021F3010F1DE7954 /* MyATTDemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		338F2D1BFC11B5937D7FF8ED /* MyATTDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E8E0F6F332D4ED74D4DFC27 /* Build configuration list for PBXNativeTarget "MyATTDemoTests" */;
+			buildPhases = (
+				9AC4B4F4C9598C91B4656264 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				61661DBDB49C2E8BAE48A1FC /* PBXTargetDependency */,
+			);
+			name = MyATTDemoTests;
+			packageProductDependencies = (
+			);
+			productName = MyATTDemoTests;
+			productReference = 6F1F12AC5C652D2D9FC5723E /* MyATTDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CF3FD1ABF29320B254EBDC45 /* MyATTDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3216ECCC16255EE3A91D9857 /* Build configuration list for PBXNativeTarget "MyATTDemo" */;
+			buildPhases = (
+				E1C135AE2B41D2D103BDE335 /* Sources */,
+				5BADEE8BE5DBA5AF4F27B3A9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MyATTDemo;
+			packageProductDependencies = (
+			);
+			productName = MyATTDemo;
+			productReference = 9CE6125E6F758E6005890FD3 /* MyATTDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FD120222E0A7B9E5E0721E14 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1555EC96943777F31FDB7C30 = {
+						TestTargetID = CF3FD1ABF29320B254EBDC45;
+					};
+				};
+			};
+			buildConfigurationList = 9C5B523EC220306B3420132A /* Build configuration list for PBXProject "MyATTDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0C482DE180A3DAE4F05A6058;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E68C21E9CF5C104ED4B01DBE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CF3FD1ABF29320B254EBDC45 /* MyATTDemo */,
+				338F2D1BFC11B5937D7FF8ED /* MyATTDemoTests */,
+				1555EC96943777F31FDB7C30 /* MyATTDemoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5BADEE8BE5DBA5AF4F27B3A9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2FC070FFC7577DA2FC25EDCB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9AC4B4F4C9598C91B4656264 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4991DCFF052F20845860F86D /* UpgradePricingEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1C135AE2B41D2D103BDE335 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2398B6B7B8423E4A239F5DC /* ATTBrandingViews.swift in Sources */,
+				CD76B4597D8C05BBDD5E160F /* ATTTheme.swift in Sources */,
+				6E76B3574DA3AEB7A9376AB3 /* AccountHomeView.swift in Sources */,
+				0A9ABE33AD12CE45CC7B0389 /* BillAndPayView.swift in Sources */,
+				26660DBC075B4F8BC891FFEA /* MockAccountData.swift in Sources */,
+				E4610967B9B5F0D04E0FC7DB /* MyATTDemoApp.swift in Sources */,
+				32879182A94EC54863FF531F /* PlanUpgradeCheckoutView.swift in Sources */,
+				A59F68BAF8BC2C00C16411A0 /* RootTabView.swift in Sources */,
+				A8A314506A9D5C784193AB99 /* ShopAndUpgradeView.swift in Sources */,
+				217070C0041475E568AE7ADC /* SupportNetworkView.swift in Sources */,
+				52C9E7A89235CD0802920C72 /* UpgradePricingEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4C68C34B84F6A310E295CEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EDB83449056A9E6616682097 /* MyATTDemoUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		61661DBDB49C2E8BAE48A1FC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CF3FD1ABF29320B254EBDC45 /* MyATTDemo */;
+			targetProxy = D5AC77E7FC7FDBBAC8D7D1C7 /* PBXContainerItemProxy */;
+		};
+		D5962166BF892D9557CB317B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CF3FD1ABF29320B254EBDC45 /* MyATTDemo */;
+			targetProxy = 71C0805147143EBBDA358721 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D68762403B8788F3A3C3A82 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		4BF3CAD47656A7768D2E90E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.att.demo.myatt.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MyATTDemo;
+			};
+			name = Release;
+		};
+		5AD5A27CA8775353EDB205D3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.att.demo.myatt.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MyATTDemo;
+			};
+			name = Debug;
+		};
+		6FA073255A07550329B08EEA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "myAT&T";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.att.demo.myatt;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8730251D3147CFF805F07625 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "myAT&T";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.att.demo.myatt;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		907FFCBBF3643B08E33B1DFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.att.demo.myatt.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyATTDemo.app/MyATTDemo";
+			};
+			name = Debug;
+		};
+		9B3EA7E8D7C925C1B9B6AA66 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		EB2A4D5BB4F4B46B10472087 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.att.demo.myatt.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyATTDemo.app/MyATTDemo";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		306AFF4D8B1A690E1DADF062 /* Build configuration list for PBXNativeTarget "MyATTDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5AD5A27CA8775353EDB205D3 /* Debug */,
+				4BF3CAD47656A7768D2E90E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3216ECCC16255EE3A91D9857 /* Build configuration list for PBXNativeTarget "MyATTDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8730251D3147CFF805F07625 /* Debug */,
+				6FA073255A07550329B08EEA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3E8E0F6F332D4ED74D4DFC27 /* Build configuration list for PBXNativeTarget "MyATTDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				907FFCBBF3643B08E33B1DFA /* Debug */,
+				EB2A4D5BB4F4B46B10472087 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9C5B523EC220306B3420132A /* Build configuration list for PBXProject "MyATTDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9B3EA7E8D7C925C1B9B6AA66 /* Debug */,
+				0D68762403B8788F3A3C3A82 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FD120222E0A7B9E5E0721E14 /* Project object */;
+}
