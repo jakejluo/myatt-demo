@@ -44,26 +44,20 @@ struct PlanUpgradeCheckoutView: View {
     }
 
     private var checkoutScrollContent: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            selectedDeviceCard
-            planPickerCard
-            savingsTogglesCard
-            priceBreakdownCard
-
-            Button {
-                appState.lastUpgradeConfirmation = confirmationCode
-                withAnimation(.easeInOut(duration: 0.2)) {
-                    orderConfirmed = true
-                }
-            } label: {
-                Text("Confirm upgrade")
+        ScrollView(.vertical, showsIndicators: false) {
+            VStack(alignment: .leading, spacing: 14) {
+                selectedDeviceCard
+                planPickerCard
+                savingsTogglesCard
+                priceBreakdownCard
             }
-            .buttonStyle(ATTPrimaryButtonStyle())
-            .accessibilityIdentifier("confirm_upgrade_button")
+            .padding(.horizontal, ATTTheme.horizontalPadding)
+            .padding(.top, 14)
+            .padding(.bottom, 20)
         }
-        .padding(.horizontal, ATTTheme.horizontalPadding)
-        .padding(.top, 14)
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .safeAreaInset(edge: .bottom) {
+            stickyCheckoutFooter
+        }
     }
 
     private var selectedDeviceCard: some View {

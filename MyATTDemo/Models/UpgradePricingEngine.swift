@@ -26,7 +26,7 @@ enum UpgradePricingEngine {
         let tradeInCredit = includeTradeInPromo ? eligibleTradeInMonthlyCredit : 0.0
         let subtotal = planMonthlyPrice + deviceInstallment + estimatedTaxesAndFees
         let totalCredits = autoPayCredit + tradeInCredit
-        let monthlyTotal = max(0.0, (subtotal + totalCredits).rounded(toPlaces: 2))
+        let monthlyTotal = max(0.0, (subtotal - totalCredits).rounded(toPlaces: 2))
 
         return UpgradePricingSummary(
             planMonthlyPrice: planMonthlyPrice,
