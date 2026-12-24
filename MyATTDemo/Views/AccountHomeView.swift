@@ -53,6 +53,7 @@ struct AccountHomeView: View {
                 .padding(.bottom, 28)
             }
         }
+        .clipped()
         .background(ATTTheme.surfaceBackground)
         .sheet(isPresented: $showingQuickPaySheet) {
             MakePaymentSheet()
